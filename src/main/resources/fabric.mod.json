@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "sebmod",
+	"version": "${version}",
+	"name": "SEBMod",
+	"description": "Find my pranks",
+	"authors": [
+		"Skye Cavalier"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/sebmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.skye.sebmod.SEBMod"
+		],
+		"fabric-datagen": [
+			"net.skye.sebmod.SEBModDataGenerator"
+		]
+	},
+	"mixins": [
+		"sebmod.mixins.json"
+	],
+  "client": [
+  "net.skye.sebmod.SEBModClient"
+],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
